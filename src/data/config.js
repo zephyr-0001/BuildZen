@@ -96,7 +96,7 @@ export const BuildZenConfig = {
             "Fabrication & Water Storage": [
                 {
                     "title": "Kaveri 1000L Overhead + 4000L Sump + MS Gate",
-                    "description": "16-gauge enamel-painted MS main gate (\u20b912,000 value), MS staircase railing, 4000L concrete sump, and 1000L double-layer overhead tank."
+                    "description": "16-gauge enamel-painted MS main gate (\u20b912,000 value), compound wall complete finishing, drainage covering, MS staircase railing, 4000L concrete sump, and 1000L double-layer overhead tank."
                 }
             ]
         }
@@ -195,7 +195,7 @@ export const BuildZenConfig = {
             "Fabrication & Water Storage": [
                 {
                     "title": "Sintex 1000L Tank + 6000L Sump + Designer MS Gate",
-                    "description": "Custom 16-gauge designer MS main gate (\u20b915,000 value), robust MS stair railings, 6000L underground sump, and 1000L overhead water tank."
+                    "description": "Custom 16-gauge designer MS main gate (\u20b915,000 value), compound wall complete finishing, drainage covering, robust MS stair railings, 6000L underground sump, and 1000L overhead water tank."
                 }
             ]
         }
@@ -294,7 +294,7 @@ export const BuildZenConfig = {
             "Fabrication & Water Storage": [
                 {
                     "title": "Sintex 1000L Tank + 6000L Sump + Heavy MS Gate",
-                    "description": "Heavy-gauge designer MS gate (\u20b918,000 value), custom MS staircase railings with enamel coat, 6000L sump, and 1000L double-layered tank."
+                    "description": "Heavy-gauge designer MS gate (\u20b918,000 value), compound wall complete finishing, drainage covering, custom MS staircase railings with enamel coat, 6000L sump, and 1000L double-layered tank."
                 }
             ]
         }
@@ -393,7 +393,7 @@ export const BuildZenConfig = {
             "Fabrication & Water Storage": [
                 {
                     "title": "Sintex 1500L Triple-Layer + 7000L Sump + Sal Handrail",
-                    "description": "16-gauge Designer MS gate (\u20b922,000 value), MS staircase railings with polished Sal wood top rail, 7000L sump, and 1500L triple-layer overhead tank."
+                    "description": "16-gauge Designer MS gate (\u20b922,000 value), compound wall complete finishing, drainage covering, MS staircase railings with polished Sal wood top rail, 7000L sump, and 1500L triple-layer overhead tank."
                 }
             ]
         }
@@ -492,7 +492,7 @@ export const BuildZenConfig = {
             "Fabrication & Water Storage": [
                 {
                     "title": "Stainless Steel (SS) Railings + 7000L Sump + 2000L Tank",
-                    "description": "Heavy 16-gauge designer MS gate (\u20b928,000 value), rust-proof SS 304 staircase railings, 7000L sump, and 2000L triple-layer Sintex tank."
+                    "description": "Heavy 16-gauge designer MS gate (\u20b928,000 value), compound wall complete finishing, drainage covering, rust-proof SS 304 staircase railings, 7000L sump, and 2000L triple-layer Sintex tank."
                 }
             ]
         }
@@ -591,7 +591,7 @@ export const BuildZenConfig = {
             "Fabrication & Water Storage": [
                 {
                     "title": "SS 304 Grade Railings + 8000L Sump + Grand MS Gate",
-                    "description": "Heavy 14-gauge luxury entrance gate (\u20b960,000 value), SS 304 grade glass/steel staircase railings, 8000L sump, and 2000L triple-layer tank."
+                    "description": "Heavy 14-gauge luxury entrance gate (\u20b960,000 value), compound wall complete finishing, drainage covering, SS 304 grade glass/steel staircase railings, 8000L sump, and 2000L triple-layer tank."
                 }
             ]
         }

@@ -148,6 +148,16 @@ export default function Estimator({ config }) {
         packageDetailsText += items.map(item => `- ${item.title}: ${item.description}`).join('\n');
       });
     }
+
+    packageDetailsText += "\n\n[BUILT-UP AREA MEASUREMENT GUIDELINES]\n";
+    packageDetailsText += "- Ground floor area will be considered as site area for measurement of built up area.\n";
+    packageDetailsText += "- All other floors will be considered as slab area including balconies and utilities, common areas and staircase for measurement of built up area.\n";
+    packageDetailsText += "- All double heights inside the building will be considered as full built up areas and no deduction for slab will be made in the measurements of built up area.\n";
+    packageDetailsText += "- Terrace area lift machine room, water tank, staircase head room etc will be measured as slab areas.\n";
+
+    packageDetailsText += "\n\n[STANDARD CLIENT TERMS & SCOPE OF WORK]\n";
+    packageDetailsText += "- Sanctions & Utilities: Governmental Liaisoning, plan approvals, BESCOM deposits, BWSSB connections, and temporary site utilities are under the client's scope.\n";
+    packageDetailsText += "- Taxes & Validity: Quoted rates are exclusive of GST (Standard 18% applicable). Rates reflect current market indexes and are subject to final contract signing.\n";
   }
 
   return (
