@@ -95,7 +95,7 @@ function App() {
             </div>
             <div className="footer-col">
               <h4>Contact Us</h4>
-              <p>✉️ info@buildzen.in</p>
+              <p>✉️ buildzen@outlook.com</p>
               <p>📞 +91 7676514415</p>
             </div>
             <div className="footer-col">
