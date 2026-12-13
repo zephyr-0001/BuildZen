@@ -32,11 +32,26 @@ function App() {
 
   return (
     <>
+      {/* Recolor only the warm house strokes; retain the original light/dark hand and outlines. */}
+      <svg aria-hidden="true" width="0" height="0" style={{ position: 'absolute', pointerEvents: 'none' }}>
+        <defs>
+          <filter id="buildzen-orange-house" colorInterpolationFilters="sRGB">
+            <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  12 0 -12 0 -0.12" result="warmPixels" />
+            <feComposite in="warmPixels" in2="SourceGraphic" operator="in" result="houseMask" />
+            <feFlood floodColor="#F97316" result="brandOrange" />
+            <feComposite in="brandOrange" in2="houseMask" operator="in" result="orangeHouse" />
+            <feMerge>
+              <feMergeNode in="SourceGraphic" />
+              <feMergeNode in="orangeHouse" />
+            </feMerge>
+          </filter>
+        </defs>
+      </svg>
       <BackgroundPattern />
       <nav className="navbar">
         <div className="container nav-container">
           <div className="logo" onClick={() => navigateTo('home')} style={{ cursor: 'pointer', fontSize: '1.85rem' }}>
-            <img src={theme === 'dark' ? "/logo-dark.png" : "/logo-light.png"} alt="BuildZen Logo" style={{ height: '84px', marginRight: '15px', objectFit: 'contain' }} />
+            <img src={theme === 'dark' ? "/logo-dark.png" : "/logo-light.png"} alt="BuildZen Logo" style={{ height: '84px', marginRight: '15px', objectFit: 'contain', filter: 'url(#buildzen-orange-house)' }} />
             <div style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
               <div style={{ height: '3px', width: '100%', backgroundColor: 'var(--color-text-main)', marginBottom: '4px', borderRadius: '2px' }}></div>
               <span style={{ display: 'inline-block', lineHeight: 1, letterSpacing: '1px', fontFamily: "'Times New Roman', Times, serif" }}>
@@ -81,7 +96,7 @@ function App() {
           <div className="footer-content">
             <div className="footer-col">
               <div className="logo mb-2" style={{ fontSize: '1.85rem', display: 'flex', alignItems: 'center' }}>
-                <img src={theme === 'dark' ? "/logo-dark.png" : "/logo-light.png"} alt="BuildZen Logo" style={{ height: '84px', marginRight: '15px', objectFit: 'contain' }} />
+                <img src={theme === 'dark' ? "/logo-dark.png" : "/logo-light.png"} alt="BuildZen Logo" style={{ height: '84px', marginRight: '15px', objectFit: 'contain', filter: 'url(#buildzen-orange-house)' }} />
                 <div style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
                   <div style={{ height: '3px', width: '100%', backgroundColor: 'white', marginBottom: '4px', borderRadius: '2px' }}></div>
                   <span style={{ display: 'inline-block', lineHeight: 1, letterSpacing: '1px', fontFamily: "'Times New Roman', Times, serif" }}>
